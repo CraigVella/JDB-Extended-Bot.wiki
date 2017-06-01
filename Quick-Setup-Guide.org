@@ -49,7 +49,7 @@ On a first-time run the Config file should contain the following
 
 ** Joining your Bot to a Discord Server
 1. From the [[https://discordapp.com/developers/applications/me][Discord Applications Web Portal]] Select your Application and find The Client ID
-2.  Using the following Link (https://discordapp.com/oauth2/authorize?client_id=[YOUR_CLIENT_ID_HERE]&scope=bot&permissions=523328) Replace [YOUR_CLIENT_ID_HERE] with the Client ID Provided for your Bot from Discord and Navigate to the link
+2.  Using the following Link =https://discordapp.com/oauth2/authorize?client_id=[YOUR_CLIENT_ID_HERE]&scope=bot&permissions=523328= Replace [YOUR_CLIENT_ID_HERE] with the Client ID Provided for your Bot from Discord and Navigate to the link
 3. Add Your Bot to your server
 4. You should now see your bot Online in your server
 
