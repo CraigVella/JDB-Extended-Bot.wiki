@@ -1,0 +1,61 @@
+* JDB Extended Bot Quick Setup Guide
+** Download JDB Extended Bot
+
+1. Ensure you have at least Java 8 installed (You can download Java [[http://www.oracle.com/technetwork/java/javase/downloads/index.html][Here]])
+2. Download the latest [[https://github.com/ChaseHQ/JDB-Extended-Bot/releases][JDB Extended Bot JAR Here]]
+3. Save it to a New Folder (Folder name does not matter)
+4. Navigate to the folder where the Bot is from Command Line
+5. To run the Server type =java -jar JDB-Extended-Bot-X.X.jar= (Where X.X is the version)
+6. The following output should show on screen[[http://reztek.net/JDB/Wiki-Images/QSGuide_1.PNG]]
+7. Navigate to the BOT Directory and edit BotConfig.conf
+*** Editing the Config File
+On a first-time run the Config file should contain the following
+#+BEGIN_EXAMPLE
+    {
+         "BOT_TOKEN"             : "",
+	
+	"TIMER_TICK"            : 60000,
+	"TMP_LOCATION"          : "/tmp/",
+	
+	"WWW_HOST"              : "",
+	"WWW_BADGE_CACHE"       : "",
+	"WWW_ASSETS"            : "",
+	"LOCAL_BADGE_CACHE"     : "",
+	
+	"DB_HOST"               : "",
+	"DB_USER"               : "",
+	"DB_PASS"               : "",
+	"DB_DBASE"              : "",
+	
+	"ENABLE_CUSTOM_CMDS"    : false,
+    }
+#+END_EXAMPLE
+ To get set up and running the only mandatory thing that needs to be filled in is "BOT_TOKEN". A Bot token can be obtained from discord after logging in, at the following URL: [[https://discordapp.com/developers/applications/me]]
+
+** Obtaining a Discord Bot Token
+1. After logging into Discord Web App, follow this link [[https://discordapp.com/developers/applications/me]]
+2. Click "New App"
+3. Fill in App Name
+4. Click "Create App"
+5. After Bot is created click "Create a Bot User"
+6. Add a Bot to this App? Prompt - Click "Yes, do it!"
+7. Under "App Bot User" Section you should see in bold the words 'Token' with 'click to reveal' next to it Click to reveal Bot Token:
+8. Copy and paste what is revealed into your BOT_TOKEN field in the BotConfig.conf file, This is your BOT Token
+
+** Run your bot again
+1. Once again run your bot from command line as we did earlier =java -jar JDB-Extended-Bot-X.X.jar=
+2. If all is successful the following should be your output [[http://reztek.net/JDB/Wiki-Images/QSGuide_4.PNG]]
+3. Your Bot is now running and your root Bot folder should now contain the following [[http://reztek.net/JDB/Wiki-Images/QSGuide_5.PNG]]
+
+** Joining your Bot to a Discord Server
+1. From the [[https://discordapp.com/developers/applications/me][Discord Applications Web Portal]] Select your Application and find The Client ID
+2.  Using the following Link (https://discordapp.com/oauth2/authorize?client_id=[YOUR_CLIENT_ID_HERE]&scope=bot&permissions=523328) Replace [YOUR_CLIENT_ID_HERE] with the Client ID Provided for your Bot from Discord and Navigate to the link
+3. Add Your Bot to your server
+4. You should now see your bot Online in your server
+
+** Test the Bot
+1. Type anyone of the builtin commands such as =!version= and the Bot should respond
+
+** What Now?
+Add plugins to the plugin directory! And Extend the Bot! If you really feel up to it, write your own plugin!
+
