@@ -1,0 +1,17 @@
+* The Config File
+** Default Config File Reference
+|Config Key|Description|Default Value|
+|BOT_TOKEN|The Discord Bot Token, Obtained from Discord|Not Set|
+|TIMER_TICK|The speed in which the task ticker ticks|60000 (1 min)|
+|TMP_LOCATION|A Temp location on your HDD for Temp Files (Optional)|/tmp/|
+|WWW_HOST|The Root Host Location of your Web Server (Optional)|Not Set|
+|WWW_BADGE_CACHE|A hosted directory for Badges (Optional)|Not Set|
+|WWW_ASSETS|A hosted directory for assets (Optional)|Not Set|
+|LOCAL_BADGE_CACHE|The Local Directory of Hosted Badge Cache Directory|Not Set|
+|DB_HOST|MySQL DB Host (Optional)|Not Set|
+|DB_USER|MySQL DB User (Optional)|Not Set|
+|DB_PASS|MySQL DB User Password (Optional)|Not Set|
+|DB_DBASE|MySQL DB Name (Optional)|Not Set|
+|ENABLE_CUSTOM_CMDS|Enable builtin Custom Command Plugin (Requires MySQL DB)|false|
+
+(Optional) = Only used by certain plugins that require that functionality
