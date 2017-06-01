@@ -136,6 +136,6 @@ You have just completed your very first plugin. There are many advanced features
 Here are some examples of plugins using more advanced feature set like Badges - 
 
 [[http://reztek.net/JDB/Wiki-Images/QDev_17.PNG]]
-+This is from the DestinyPluginPack Located Here -  [[https://github.com/ChaseHQ/DestinyPluginPack]]
++ This is from the DestinyPluginPack Located Here -  [[https://github.com/ChaseHQ/DestinyPluginPack]]
 
-+A Fun plugin for grabbing some Taco's on the fly! - [[https://github.com/ChaseHQ/TacoGenerator]]
++ A Fun plugin for grabbing some Taco's on the fly! - [[https://github.com/ChaseHQ/TacoGenerator]]
