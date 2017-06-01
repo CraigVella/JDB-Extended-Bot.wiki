@@ -3,9 +3,69 @@
 ** Creating your first Plugin
 This quick start guide will get you setup on your path to building your first plugin. It will not go into the advanced features of JDB Extended Bot; such as Badges and Tasks. But It will give you a starting point for using those things in the future.
 
+This guide assumes you have already setup a bot and have it running using the [[https://github.com/ChaseHQ/JDB-Extended-Bot/wiki/Quick-Setup-Guide][Quick Setup Guide]]
+
 As Always please look at the Java Doc for up to date Documentation [[http://reztek.net/JDB/doc][*Located Here*]]
 *** Hello World!
 Select an IDE that you're familiar with, for this example, we will be using the [[http://www.eclipse.org/][Eclipse IDE]]
 
 *** Creating a New Project
-1. Download the latest JDB Bot JAR file located [[https://github.com/ChaseHQ/JDB-Extended-Bot/releases][Here]]
++ Download the latest JDB Bot JAR file located [[https://github.com/ChaseHQ/JDB-Extended-Bot/releases][Here]]
++ Download the Current Used JDA Jar File located at the bottom of the [[https://github.com/ChaseHQ/JDB-Extended-Bot/blob/master/README.md][JDB's Readme File]]
++ Open Eclipse and start a New Java Project
++ Give your project a name and a location and click finish 
+[[http://reztek.net/JDB/Wiki-Images/QDev_1.PNG]]
++ Open up your project Properties By right clicking your project and going to properties
+[[http://reztek.net/JDB/Wiki-Images/QDev_4.PNG]]
++ Under the =Java Build Path= Pane, select the =Libraries= Tab and Select =Add External JARs...=
+[[http://reztek.net/JDB/Wiki-Images/QDev_5.PNG]]
++ Navigate to Both the JDB-Extended-Bot and JDA Library and Add them to your project
+[[http://reztek.net/JDB/Wiki-Images/QDev_6.PNG]]
++ Create a new Package within your project
+[[http://reztek.net/JDB/Wiki-Images/QDev_2.PNG]]
++ Give your package a descriptive name
+[[http://reztek.net/JDB/Wiki-Images/QDev_3.PNG]]
++ Create a class under that package
+[[http://reztek.net/JDB/Wiki-Images/QDev_7.PNG]]
++ Extend CommandModule and setup the constructor as follows
+#+BEGIN_EXAMPLE
+package my.plugin.helloword;
+
+import com.reztek.Base.CommandModule;
+
+public class HelloWorld extends CommandModule{
+
+	public static final String PLUGIN_ID = "HELLOWORLD";
+	
+	public HelloWorld() {
+		super(PLUGIN_ID);
+	}
+	
+}
+#+END_EXAMPLE
+
+The Parent Class requires a String for a Unique Identifier of your Plugin to be passed to it. Here we use the ID of "HELLOWORLD", this ID is defined by the developer.
+
++ Next add the unimplemented method of =processCommand(String command, String arguments, MessageRecievedEvent mre)=
+#+BEGIN_EXAMPLE
+package my.plugin.helloword;
+
+import com.reztek.Base.CommandModule;
+
+import net.dv8tion.jda.core.events.message.MessageReceivedEvent;
+
+public class HelloWorld extends CommandModule{
+
+	public static final String PLUGIN_ID = "HELLOWORLD";
+	
+	public HelloWorld() {
+		super(PLUGIN_ID);
+	}
+
+	@Override
+	public void processCommand(String arg0, String arg1, MessageReceivedEvent arg2) {
+				
+	}
+	
+}
+#+END_EXAMPLE
