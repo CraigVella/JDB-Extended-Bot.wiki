@@ -54,7 +54,7 @@ On a first-time run the Config file should contain the following
 4. You should now see your bot Online in your server
 
 ** Test the Bot
-1. Type anyone of the builtin commands such as =!version= and the Bot should respond
+Type anyone of the builtin commands such as =!version= and the Bot should respond
 
 ** What Now?
 Add plugins to the plugin directory! And Extend the Bot! If you really feel up to it, write your own plugin!
