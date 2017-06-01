@@ -9,3 +9,13 @@ JDB allows you to get a bot up and running within seconds, and on the fly add co
 
 ### Why JDB Extended Bot? (For Developers)
 With a fast and easy to build approach to plugins, JDB Extended Bot allows you to focus on your idea, instead of the framework. 
+
+## Getting Started
+
+### Quick Start
+Setting up the Bot for the first time?
+Take a look at the Quick Setup Guide
+
+### Writing a plugin
+Developer looking to write a plugin? 
+Take a look at the Quick Start Developers Guide
