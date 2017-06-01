@@ -63,9 +63,68 @@ public class HelloWorld extends CommandModule{
 	}
 
 	@Override
-	public void processCommand(String arg0, String arg1, MessageReceivedEvent arg2) {
+	public void processCommand(String command, String arguments, MessageReceivedEvent mre) {
 				
 	}
 	
 }
 #+END_EXAMPLE
+*** Adding Credit
++ Lets set up a Readable Module Name, Author, and a Version to your plugin (Although this step is optional, it really does make it look good!)
+By using =setModuleNameAndAuthor(String Name, String Author)= We can assign a bit of an identity to the plugin, we can also use =setVersion(String Version)= to set a readable version as well
+[[http://reztek.net/JDB/Wiki-Images/QDev_8.PNG]]
+
+*** Our first Command!
++ Lets add the command "hi" to our plugin
++ In our constructor we are going to use the method =addCommand(String Command)= to add a command this plugin responds to
++ Commands are case insensitive so it doesn't matter if we capitalize it or not
+[[http://reztek.net/JDB/Wiki-Images/QDev_9.PNG]]
++ Now that we have our first command, whenever anyone types =!hi= in the discord channel, our plugin will get this command set to our =processCommand()= method - Lets process it!
+[[http://reztek.net/JDB/Wiki-Images/QDev_10.PNG]]
++ We check the command string to see if it's "hi" (Here we could check for multiple commands we have registered to receive notifications for) and if it is, we can send a message back to the channel!
++ Here is the code for our plugin, in copy and paste format
+#+BEGIN_EXAMPLE
+package my.plugin.helloword;
+
+import com.reztek.Base.CommandModule;
+
+import net.dv8tion.jda.core.events.message.MessageReceivedEvent;
+
+public class HelloWorld extends CommandModule{
+
+	public static final String PLUGIN_ID = "HELLOWORLD";
+	public static final String PLUGIN_VER = "1.0";
+	
+	public HelloWorld() {
+		super(PLUGIN_ID);
+		setModuleNameAndAuthor("Hello World Plugin!", "John Smith");
+		setVersion(PLUGIN_VER);
+		addCommand("hi");
+	}
+
+	@Override
+	public void processCommand(String command, String arguments, MessageReceivedEvent mre) {
+		if (command.equals("hi")) {
+			mre.getChannel().sendMessage("Hello World!").queue();
+		}
+	}
+	
+}
+#+END_EXAMPLE
++ Our plugin is now complete! Lets see how to add it to our Bot!
+
+*** Exporting our plugin
++ Right click our Project and select Export 
+[[http://reztek.net/JDB/Wiki-Images/QDev_11.PNG]]
++ Select JAR file
+[[http://reztek.net/JDB/Wiki-Images/QDev_12.PNG]]
++ Select the Project and Package, 'Export generated class files and resources' and Give the Jar a nice name
+[[http://reztek.net/JDB/Wiki-Images/QDev_13.PNG]]
++ Place the new Plugin in the plugins folder of your bot
+[[http://reztek.net/JDB/Wiki-Images/QDev_14.PNG]]
++ Start your bot up!
++ You should see your plugin show up when the Command Modules are loaded
+[[http://reztek.net/JDB/Wiki-Images/QDev_15.PNG]]
+
+*** Issue Your Command
++ Go to your Discord Server and issue your command =!hi=
