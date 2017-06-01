@@ -18,4 +18,4 @@ Take a look at the [[Quick Setup Guide|Quick-Setup-Guide]]
 
 ### Writing a plugin
 Developer looking to write a plugin? 
-Take a look at the Quick Start Developers Guide
+Take a look at the [[Quick Start Developers Guide|Quick-Start-Developers-Guide]]
