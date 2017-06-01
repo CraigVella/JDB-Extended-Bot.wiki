@@ -14,7 +14,7 @@ With a fast and easy to build approach to plugins, JDB Extended Bot allows you t
 
 ### Quick Start
 Setting up the Bot for the first time?
-Take a look at the Quick Setup Guide
+Take a look at the Quick Setup Guide[[my internal link|Quick-Setup-Guide]]
 
 ### Writing a plugin
 Developer looking to write a plugin? 
