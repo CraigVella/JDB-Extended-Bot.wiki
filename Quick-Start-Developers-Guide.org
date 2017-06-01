@@ -134,7 +134,8 @@ public class HelloWorld extends CommandModule{
 You have just completed your very first plugin. There are many advanced features that you can use in JDB - Such as Tasks, Badges, on Join events and on Leave events. Being that it is all developed in Java you can use any Java library you wish as well!
 
 Here are some examples of plugins using more advanced feature set like Badges - 
-[[http://reztek.net/JDB/Wiki-Images/QDev_17.PNG]]
-This is from the DestinyPluginPack Located Here -  [[https://github.com/ChaseHQ/DestinyPluginPack]]
 
-A Fun plugin for grabbing some Taco's on the fly! - [[https://github.com/ChaseHQ/TacoGenerator]]
+[[http://reztek.net/JDB/Wiki-Images/QDev_17.PNG]]
++This is from the DestinyPluginPack Located Here -  [[https://github.com/ChaseHQ/DestinyPluginPack]]
+
++A Fun plugin for grabbing some Taco's on the fly! - [[https://github.com/ChaseHQ/TacoGenerator]]
