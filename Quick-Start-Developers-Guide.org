@@ -1,0 +1,11 @@
+* JDB Extended Bot Quick Start Developers Guide
+
+** Creating your first Plugin
+This quick start guide will get you setup on your path to building your first plugin. It will not go into the advanced features of JDB Extended Bot; such as Badges and Tasks. But It will give you a starting point for using those things in the future.
+
+As Always please look at the Java Doc for up to date Documentation [[http://reztek.net/JDB/doc][*Located Here*]]
+*** Hello World!
+Select an IDE that you're familiar with, for this example, we will be using the [[http://www.eclipse.org/][Eclipse IDE]]
+
+*** Creating a New Project
+1. Download the latest JDB Bot JAR file located [[https://github.com/ChaseHQ/JDB-Extended-Bot/releases][Here]]

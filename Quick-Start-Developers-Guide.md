@@ -1,1 +1,0 @@
-# JDA Extended Bot Quick Start Developers Guide
